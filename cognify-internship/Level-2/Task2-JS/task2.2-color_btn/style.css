@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f6f8;
+  margin: 0;
+}
+
+#colorBtn {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #6c7ae0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
