@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <h1>📝 Notes App</h1>
+
+    <div class="top-bar">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search notes..."
+        >
+
+        <button id="addBtn">
+            + Add Note
+        </button>
+
+    </div>
+
+</header>
+
+<main>
+
+    <div id="notesContainer">
+
+        <!-- Notes will appear here -->
+
+    </div>
+
+</main>
+
+<!-- Popup -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <h2>Add New Note</h2>
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Title"
+        >
+
+        <textarea
+            id="description"
+            placeholder="Write your note..."
+        ></textarea>
+
+        <div class="buttons">
+
+            <button id="saveBtn">
+                Save
+            </button>
+
+            <button id="cancelBtn">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
